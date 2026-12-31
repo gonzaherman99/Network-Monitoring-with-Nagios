@@ -1,5 +1,3 @@
 # Network-Monitoring-with-Nagios
 
-A small Nagios Core setup for macOS that monitors hosts and services from your own machine. It includes ready-made checks for ping, HTTP and open ports, plus a default contact that writes alerts to a log file, so no email setup is needed. 
-
-Work is still in Progress......
+This small repository made to be used in Debian and MacOS (interpreting that is already install of course). But most importantly, this would server to have a template and what is what on the Nagios files, for other admins and engineers to know what is what and how the each file works.
